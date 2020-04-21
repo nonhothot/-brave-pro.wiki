@@ -1,0 +1,1 @@
+this is my thinking i will make recipi for hoe to cook at home it will have advantage for future of could kitchen but i think it doesn't mass cause it unconvinience people like convineuen thing 
